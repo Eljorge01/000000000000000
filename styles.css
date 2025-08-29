@@ -1,0 +1,149 @@
+@import url("https://fonts.googleapis.com/css2?family=Martel:wght@200;300;400;600;700;800;900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Martel";
+}
+
+#apresentação {
+  position: relative;
+  width: 100%;
+  height: 42rem;
+  background-color: aqua;
+}
+
+#imagem-container {
+  width: 100%;
+  height: 100%;
+  justify-items: center;
+}
+
+#imagem {
+  object-fit: cover;
+  object-position: center;
+  height: 100%;
+  width: 100%;
+}
+
+#logo-container {
+  width: 100%;
+}
+
+#logo {
+  height: 50px;
+  width: 50%;
+}
+
+#categoria-container {
+  top: 0;
+  z-index: 2;
+  position: absolute;
+  width: 100%;
+  height: 4rem;
+  background-color: rgb(247, 247, 247);
+  justify-content: end;
+  display: flex;
+  align-items: center;
+}
+
+#categoria {
+  z-index: 2;
+  width: 90%;
+  justify-content: space-around;
+  display: flex;
+}
+
+.info {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+#bem-vindo {
+  z-index: 0;
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  color: rgb(255, 255, 255);
+  z-index: 2;
+  font-size: 1rem; /* opcional, só pra destacar */
+  background-color: rgba(24, 23, 23, 0.6);
+  padding: 8rem;
+  justify-items: center;
+}
+
+#itens {
+  margin-top: 12%;
+}
+
+p {
+  margin-top: 1rem;
+  font-size: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+.intro-capa {
+  width: 100%;
+  height: 45rem;
+  justify-content: center;
+  padding: 10px;
+  background-color: rgb(221, 218, 218);
+}
+
+#sobre-condominio {
+  padding: 10px;
+  width: 100%;
+  justify-items: center;
+  margin-top: 2rem;
+}
+
+#h-condo {
+  display: flex;
+  margin-top: 1rem;
+}
+
+#icon-img {
+  justify-content: space-around;
+  height: 3rem;
+  margin-right: 1rem;
+}
+
+#p-condo {
+  width: 48%;
+  margin-top: 5rem;
+  margin-left: 2rem;
+}
+
+.img-card {
+  width: 100%;
+  height: 100%;
+  border-radius: 5px;
+  background-position: center;
+  background-size: cover;
+}
+
+#cards-container {
+  height: 40rem;
+  width: 100%;
+  align-items: center;
+  display: flex;
+}
+
+#cards {
+  width: 100%;
+  height: 80%;
+  background-color: black;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+#card {
+  width: 300px;
+  height: 300px;
+}

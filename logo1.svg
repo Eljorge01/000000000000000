@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="180" viewBox="0 0 820 180" role="img" aria-label="Edifício Condotech">
+  <title>Edifício Condotech</title>
+  <rect width="100%" height="100%" fill="transparent"></rect>
+  <g fill="#1f2a44">
+    <!-- Texto menor "EDIFÍCIO" -->
+    <text x="50%" y="40%" text-anchor="middle" font-family="Poppins, Montserrat, Inter, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="10">
+      EDIFÍCIO
+    </text>
+
+    <!-- Linha decorativa -->
+    <rect x="160" y="55%" width="500" height="2" rx="1" fill="#1f2a44" opacity="0.4"></rect>
+
+    <!-- Texto principal "CONDOTECH" -->
+    <text x="50%" y="78%" text-anchor="middle" font-family="Poppins, Montserrat, Inter, Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="7">
+      CONDOTECH
+    </text>
+  </g>
+</svg>
